@@ -140,4 +140,4 @@ mai-dice/
 
 ## 许可证
 
-MIT License
+原创移植部分采用 [MITNC-1.0](LICENSE)。上游代码保留 [MIT 许可](LICENSE.upstream)。
